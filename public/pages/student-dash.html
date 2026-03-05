@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Internship Portal</title>
+    <link rel="stylesheet" href="../css/style.css">
+     <link rel="stylesheet" href="../css-2/dashboard.css"></head>
+<body class="dashboard-page">
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <h1 class="portal-logo">Internship Portal</h1>
+            <h2 class="module-title">Student Module</h2>
+            
+            <nav class="nav-links">
+                <a href="#" class="active-link"><i class="icon-dashboard"></i> Dashboard</a>
+                <a href="#"><i class="icon-profile"></i> Profile</a>
+                <a href="#"><i class="icon-companies"></i> Companies & Internships</a>
+                <a href="#"><i class="icon-apply"></i> Apply for Internship</a>
+                <a href="#"><i class="icon-applied"></i> Applied Companies</a>
+                <a href="#"><i class="icon-upload"></i> Upload Offer Letter</a>
+            </nav>
+
+            <div class="user-profile-section">
+                <p class="user-name" id="userNameDisplay"></p>
+                <p class="user-email" id="userEmailDisplay"></p>
+                <a href="#" class="logout-link"><i class="icon-logout"></i> Logout</a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="welcome-header">
+                <h1 class="welcome-title" id="welcomeMessage">Welcome back, Student!</h1>
+                <p class="welcome-subtitle">Track your internship applications and explore new opportunities.</p>
+            </header>
+
+            <section class="statistics-section" id="statsGrid">
+                </section>
+
+            <div class="lower-content-grid">
+                
+                <section class="recent-activities-panel panel">
+                    <h2>Recent Activities</h2>
+                    <ul class="activity-list" id="activityList">
+                        </ul>
+                </section>
+
+                <section class="upcoming-deadlines-panel panel">
+                    <h2>Upcoming Deadlines</h2>
+                    <div class="deadline-list">
+                        <div class="deadline-item">
+                            <h3>Meta</h3>
+                            <p>Software Engineering Intern</p>
+                            <p class="deadline-date">Deadline: Feb 10, 2026</p>
+                        </div>
+                        <div class="deadline-item">
+                            <h3>Netflix</h3>
+                            <p>Data Science Intern</p>
+                            <p class="deadline-date">Deadline: Feb 20, 2026</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <section class="quick-actions-panel panel">
+                <h2>Quick Actions</h2>
+                <div class="action-buttons-grid">
+                    <button class="action-btn"><i class="icon-browse"></i> Browse Companies</button>
+                    <button class="action-btn"><i class="icon-apply-now"></i> Apply Now</button>
+                    <button class="action-btn"><i class="icon-applications"></i> My Applications</button>
+                    <button class="action-btn"><i class="icon-upload-offer"></i> Upload Offer</button>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>

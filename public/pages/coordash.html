@@ -1,0 +1,49 @@
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <h1 class="portal-logo">Admin Panel</h1>
+        <nav class="nav-links">
+            <a href="#" class="active-link">Stats & Monitoring</a>
+            <a href="add-internship.html">Add New Opportunity</a>
+            <a href="../login.html">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <header class="welcome-header">
+            <h1>Department Coordinator Dashboard</h1>
+        </header>
+
+        <div class="statistics-section">
+            <div class="stat-card" onclick="loadStudents('Yet to Apply')">
+                <h3>Yet to Apply</h3>
+                <p id="count-unapplied">0</p>
+            </div>
+            <div class="stat-card" onclick="loadStudents('Applied')">
+                <h3>Applied</h3>
+                <p id="count-applied">0</p>
+            </div>
+            <div class="stat-card highlight" onclick="loadStudents('Has Offer')">
+                <h3>Offers Received</h3>
+                <p id="count-offers">0</p>
+            </div>
+        </div>
+
+        <section class="panel">
+            <h2 id="tableTitle">Select a category above to view students</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Applied Company</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentTableBody">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+</div>
+<script src="../js/faculty.js"></script>
